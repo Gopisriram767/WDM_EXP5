@@ -1,5 +1,5 @@
 ### EX5 Information Retrieval Using Boolean Model in Python
-### DATE: 
+### DATE: 31/10/2026
 ### AIM: To implement Information Retrieval Using Boolean Model in Python.
 ### Description:
 <div align = "justify">
@@ -90,4 +90,11 @@ if __name__ == "__main__":
 
 ### Output:
 
+![alt text](exp5(1).png)
+![alt text](exp5(2).png)
+![alt text](exp5(3).png)
+
+
 ### Result:
+
+Thus, the python program to implement Information Retrieval Using Boolean Model is executed successfully.
